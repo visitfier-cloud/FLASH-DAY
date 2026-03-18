@@ -1,0 +1,34 @@
+  <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+#scroll {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 40px;
+  color: white;
+  font-family: Arial, sans-serif;
+  animation: scroll-left 60s linear infinite;
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+</style>
+</head>
+<body>
+
+<div id="scroll">
+Lufta në Lindjen e Mesme përshkallëzohet *** SHBA rrit praninë ushtarake *** Tregjet në panik *** Inflacioni rritet *** Kosova në tension *** Shqipëria rrit turizmin ***
+</div>
+
+</body>
+</html>
